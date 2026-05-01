@@ -1,0 +1,6 @@
+1. buscar la información
+2. revisar la fuente
+3. confirmar la noticia
+4. analizar la fecha
+5. detectar que el contenido no sea falso
+6. compartir responsablemente la información

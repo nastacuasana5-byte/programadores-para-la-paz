@@ -1,0 +1,8 @@
+preguntas1
+respuesta: b
+
+pregunta2
+respuesta: c
+
+pregunta3
+respuesta: b
